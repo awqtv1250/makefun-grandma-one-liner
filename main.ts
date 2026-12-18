@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from 'fs';
-// Grandma has entered the group chat:
+// Revised: grandma has entered the group chat, glasses pending:
 const parts = [
   'Sweetie, I joined the group chat, so nobody say anything fun ',
   'until I find my glasses and my opinions.',
